@@ -12,3 +12,6 @@ __pycache__/
 
 # macOS files
 .DS_Store
+
+# ChromaDB generated database
+backend/chroma_db/
